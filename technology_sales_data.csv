@@ -1,0 +1,25 @@
+Month,Region,Product,Unit Price,Units Sold,Revenue
+January,North,Laptop,1200,14,16800
+January,South,Laptop,1200,9,10800
+January,East,Tablet,600,18,10800
+January,West,Desktop,900,11,9900
+February,North,Laptop,1200,16,19200
+February,South,Tablet,600,22,13200
+February,East,Desktop,900,13,11700
+February,West,Laptop,1200,10,12000
+March,North,Desktop,900,20,18000
+March,South,Laptop,1200,12,14400
+March,East,Tablet,600,25,15000
+March,West,Desktop,900,14,12600
+April,North,Laptop,1200,18,21600
+April,South,Desktop,900,15,13500
+April,East,Tablet,600,28,16800
+April,West,Laptop,1200,13,15600
+May,North,Tablet,600,30,18000
+May,South,Laptop,1200,14,16800
+May,East,Desktop,900,17,15300
+May,West,Tablet,600,20,12000
+June,North,Laptop,1200,22,26400
+June,South,Tablet,600,24,14400
+June,East,Desktop,900,19,17100
+June,West,Laptop,1200,15,18000
